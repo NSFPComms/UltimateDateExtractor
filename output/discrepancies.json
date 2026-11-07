@@ -1186,7 +1186,7 @@
         "daysApart": 4
       }
     ],
-    "overallStatus": "Application Open",
+    "overallStatus": "Application Closed",
     "overallMin": "2026-03-20",
     "overallMax": "2026-11-02",
     "actionItems": [],
@@ -1597,7 +1597,7 @@
       "annualDeadlines": "https://college.emory.edu/national-awards/student-resources/annual-deadlines.html"
     },
     "discrepancies": [],
-    "overallStatus": "Application Closed",
+    "overallStatus": "Results Pending",
     "overallMin": "2026-10-30",
     "overallMax": "2026-10-30",
     "actionItems": [
@@ -1755,24 +1755,6 @@
           "context": "other",
           "isTentative": true,
           "hint": "The $1,500 grant can be used toward any CIEE summer or semester program through summer 2028"
-        },
-        {
-          "raw": "October 29",
-          "date": "2027-10-29",
-          "dateEnd": null,
-          "type": "date",
-          "context": "other",
-          "isTentative": false,
-          "hint": "Thursday, October 29, 2:00 PM ET"
-        },
-        {
-          "raw": "November 4",
-          "date": "2027-11-04",
-          "dateEnd": null,
-          "type": "date",
-          "context": "other",
-          "isTentative": false,
-          "hint": "Wednesday, November 4, 12:00 PM ET"
         },
         {
           "raw": "November 17",
@@ -3759,7 +3741,7 @@
       "annualDeadlines": "https://college.emory.edu/national-awards/student-resources/annual-deadlines.html"
     },
     "discrepancies": [],
-    "overallStatus": "Application Closed",
+    "overallStatus": "Results Pending",
     "overallMin": "2026-10-30",
     "overallMax": "2026-10-30",
     "actionItems": [
@@ -4261,7 +4243,7 @@
       "annualDeadlines": "https://college.emory.edu/national-awards/student-resources/annual-deadlines.html"
     },
     "discrepancies": [],
-    "overallStatus": "Results Pending",
+    "overallStatus": "Dormant (Cycle Closed)",
     "overallMin": "2026-06-15",
     "overallMax": "2026-09-08",
     "actionItems": [],
@@ -5963,7 +5945,7 @@
       "annualDeadlines": "https://college.emory.edu/national-awards/student-resources/annual-deadlines.html"
     },
     "discrepancies": [],
-    "overallStatus": "Lookout for Open Date",
+    "overallStatus": "App Open Soon if Not Now",
     "overallMin": "2027-01-29",
     "overallMax": "2027-01-29",
     "actionItems": [
@@ -6091,7 +6073,7 @@
       "annualDeadlines": "https://college.emory.edu/national-awards/student-resources/annual-deadlines.html"
     },
     "discrepancies": [],
-    "overallStatus": "Lookout for Open Date",
+    "overallStatus": "App Open Soon if Not Now",
     "overallMin": "2027-02-01",
     "overallMax": "2027-02-01",
     "actionItems": [],
@@ -6213,13 +6195,13 @@
           "hint": "May 30 - August 7, 2027"
         },
         {
-          "raw": "May 17 - July 30, 2027",
+          "raw": "May 17 - July 25, 2027",
           "date": "2027-05-17",
-          "dateEnd": "2027-07-30",
+          "dateEnd": "2027-07-25",
           "type": "range",
           "context": "other",
           "isTentative": false,
-          "hint": "May 17 - July 30, 2027"
+          "hint": "May 17 - July 25, 2027"
         },
         {
           "raw": "June 1 - August 6, 2027",
@@ -6240,13 +6222,13 @@
           "hint": "May 24 - July 30, 2027"
         },
         {
-          "raw": "June 1 - July 30, 2027",
+          "raw": "June 1 - August 6, 2027",
           "date": "2027-06-01",
-          "dateEnd": "2027-07-30",
+          "dateEnd": "2027-08-06",
           "type": "range",
           "context": "other",
-          "isTentative": true,
-          "hint": "June 1 - July 30, 2027 (tentative)"
+          "isTentative": false,
+          "hint": "June 1 - August 6, 2027"
         },
         {
           "raw": "February 1, 2027",
@@ -6465,11 +6447,12 @@
     "sourceStatus": {
       "procedures": "not_tracked",
       "awardFinder": "no_dates_found",
-      "external": "ok",
+      "external": "no_dates_found",
       "annualDeadlines": "not_tracked"
     },
     "sourceDetail": {
-      "awardFinder": "(page had no text content at all)"
+      "awardFinder": "(page had no text content at all)",
+      "external": "sample: \"Customer Portal is not available in Staging. X Please visit the production site by clicking Here Close loading... The Charles B. Rangel International Affairs Program There are two major components to …\""
     },
     "sourceUrls": {
       "procedures": null,
@@ -6488,22 +6471,15 @@
         "type": "no_dates_found",
         "source": "awardFinder",
         "detail": "(page had no text content at all)"
+      },
+      {
+        "type": "no_dates_found",
+        "source": "external",
+        "detail": "sample: \"Customer Portal is not available in Staging. X Please visit the production site by clicking Here Close loading... The Charles B. Rangel International Affairs Program There are two major components to …\""
       }
     ],
     "recipientCheck": null,
-    "rawDates": {
-      "external": [
-        {
-          "raw": "November 2026",
-          "date": "2026-11-15",
-          "dateEnd": null,
-          "type": "period",
-          "context": "open",
-          "isTentative": true,
-          "hint": "Rangel International Affairs Summer Enrichment Program will open in November 2026"
-        }
-      ]
-    }
+    "rawDates": {}
   },
   {
     "awardName": "Rhodes",
