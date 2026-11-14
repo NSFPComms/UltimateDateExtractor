@@ -1186,7 +1186,7 @@
         "daysApart": 4
       }
     ],
-    "overallStatus": "Application Closed",
+    "overallStatus": "Results Pending",
     "overallMin": "2026-03-20",
     "overallMax": "2026-11-02",
     "actionItems": [],
@@ -6446,12 +6446,11 @@
     "awardName": "Rangel",
     "sourceStatus": {
       "procedures": "not_tracked",
-      "awardFinder": "no_dates_found",
+      "awardFinder": "ok",
       "external": "no_dates_found",
       "annualDeadlines": "not_tracked"
     },
     "sourceDetail": {
-      "awardFinder": "(page had no text content at all)",
       "external": "sample: \"Customer Portal is not available in Staging. X Please visit the production site by clicking Here Close loading... The Charles B. Rangel International Affairs Program There are two major components to …\""
     },
     "sourceUrls": {
@@ -6463,23 +6462,34 @@
       "annualDeadlines": "https://college.emory.edu/national-awards/student-resources/annual-deadlines.html"
     },
     "discrepancies": [],
-    "overallStatus": "No Dates Found",
-    "overallMin": null,
-    "overallMax": null,
+    "overallStatus": "Lookout for Open Date",
+    "overallMin": "2027-03-20",
+    "overallMax": "2027-03-20",
     "actionItems": [
-      {
-        "type": "no_dates_found",
-        "source": "awardFinder",
-        "detail": "(page had no text content at all)"
-      },
       {
         "type": "no_dates_found",
         "source": "external",
         "detail": "sample: \"Customer Portal is not available in Staging. X Please visit the production site by clicking Here Close loading... The Charles B. Rangel International Affairs Program There are two major components to …\""
       }
     ],
-    "recipientCheck": null,
-    "rawDates": {}
+    "recipientCheck": {
+      "stale": null,
+      "mostRecentYear": null,
+      "reason": "no_recipient_years_found"
+    },
+    "rawDates": {
+      "awardFinder": [
+        {
+          "raw": "Spring 2027",
+          "date": "2027-03-20",
+          "dateEnd": null,
+          "type": "period",
+          "context": "other",
+          "isTentative": true,
+          "hint": "Application Deadline: TBD, Spring 2027"
+        }
+      ]
+    }
   },
   {
     "awardName": "Rhodes",
@@ -6833,7 +6843,7 @@
         "daysApart": 1
       }
     ],
-    "overallStatus": "Results Pending",
+    "overallStatus": "Dormant (Cycle Closed)",
     "overallMin": "2026-01-15",
     "overallMax": "2026-09-10",
     "actionItems": [],
