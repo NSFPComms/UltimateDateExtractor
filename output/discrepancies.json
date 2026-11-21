@@ -43,7 +43,7 @@
           "type": "range",
           "context": "other",
           "isTentative": false,
-          "hint": "13 Follow-up Appointment(s) and Application Revisions Mar 19-25, 2027 "
+          "hint": "12 Follow-up Appointment(s) and Application Revisions Mar 19-25, 2027 "
         },
         {
           "raw": "Fall 2026",
@@ -55,13 +55,13 @@
           "hint": "1 Schedule Consultation Fall 2026 "
         },
         {
-          "raw": "January 2027",
-          "date": "2027-01-15",
+          "raw": "December 2026",
+          "date": "2026-12-15",
           "dateEnd": null,
           "type": "period",
           "context": "other",
           "isTentative": true,
-          "hint": "2 Download and Complete Application Form January 2027 "
+          "hint": "2 Create Emory Internal Application in College Connect Available by December 14, 2026 December 2026 "
         },
         {
           "raw": "January 2027",
@@ -88,7 +88,7 @@
           "type": "period",
           "context": "other",
           "isTentative": true,
-          "hint": "5 Begin Drafting Personal Statement January 2027 "
+          "hint": "5 Begin Drafting Statement of Purpose January 2027 "
         },
         {
           "raw": "February 2027",
@@ -97,7 +97,7 @@
           "type": "period",
           "context": "other",
           "isTentative": true,
-          "hint": "6 Request and Submit Outside Transcript(s): if applicable February 2027 "
+          "hint": "6 Request and Upload Outside Transcript(s): if applicable February 2027 "
         },
         {
           "raw": "February 2027",
@@ -106,16 +106,7 @@
           "type": "period",
           "context": "other",
           "isTentative": true,
-          "hint": "7 Create Emory Internal Application in College Connect and Register Recommenders Available November 29, 2026 February 2027 "
-        },
-        {
-          "raw": "March 2027",
-          "date": "2027-03-15",
-          "dateEnd": null,
-          "type": "period",
-          "context": "other",
-          "isTentative": true,
-          "hint": "8 Follow Up with Recommenders Early March 2027 "
+          "hint": "7 Follow Up with Recommenders Mid-February 2027 "
         },
         {
           "raw": "February 2027",
@@ -124,7 +115,7 @@
           "type": "period",
           "context": "other",
           "isTentative": true,
-          "hint": "9 Revise Personal Statement Be prepared to allow time to write and receive feedback on multiple drafts from a NS&FP advisor. Late February 2027  10 (For MFA Candidates Only) Prepare Artist’s Supplement Late February 2027 "
+          "hint": "8 Revise Statement of Purpose Be prepared to allow time to write and receive feedback on multiple drafts from an NS&FP advisor. Late February 2027  9 (For MFA Candidates Only) Prepare Artist’s Supplement Late February 2027 "
         },
         {
           "raw": "February 2027",
@@ -133,16 +124,17 @@
           "type": "period",
           "context": "other",
           "isTentative": true,
-          "hint": "9 Revise Personal Statement Be prepared to allow time to write and receive feedback on multiple drafts from a NS&FP advisor. Late February 2027  10 (For MFA Candidates Only) Prepare Artist’s Supplement Late February 2027 "
+          "hint": "8 Revise Statement of Purpose Be prepared to allow time to write and receive feedback on multiple drafts from an NS&FP advisor. Late February 2027  9 (For MFA Candidates Only) Prepare Artist’s Supplement Late February 2027 "
         },
         {
-          "raw": "November 29, 2026",
-          "date": "2026-11-29",
+          "raw": "December 14, 2026",
+          "date": "2026-12-14",
           "dateEnd": null,
           "type": "date",
           "context": "internal_deadline",
           "isTentative": false,
-          "hint": "7 Create Emory Internal Application in College Connect and Register Recommenders Available November 29, 2026 February 2027 "
+          "hint": "2 Create Emory Internal Application in College Connect Available by December 14, 2026 December 2026 ",
+          "consensusCount": 2
         },
         {
           "raw": "February 25, 2027",
@@ -151,8 +143,8 @@
           "type": "date",
           "context": "deadline",
           "isTentative": false,
-          "hint": "11 Internal Application Submission: Submit Application Form, Résumé, Personal Statement, and Consent Form via College Connect 4:00 PM ET February 25, 2027 ",
-          "consensusCount": 5
+          "hint": "10 Internal Application Submission: Submit Application Form, Résumé, Personal Statement, and Consent Form via College Connect 4:00 PM ET February 25, 2027 ",
+          "consensusCount": 4
         },
         {
           "raw": "March 18, 2027",
@@ -161,7 +153,7 @@
           "type": "date",
           "context": "other",
           "isTentative": false,
-          "hint": "12 Nomination Decision Letters Distributed (via email) March 18, 2027  IF NOMINATED"
+          "hint": "11 Nomination Decision Letters Distributed (via email) March 18, 2027  IF NOMINATED"
         },
         {
           "raw": "March 25, 2027",
@@ -170,7 +162,8 @@
           "type": "date",
           "context": "deadline",
           "isTentative": false,
-          "hint": "14 Final Application Deadline: submit final versions of the application form, résumé/CV, and personal statement to the NS&FP Office (ec.nationalawards@emory.edu) 4:00 pm ET on March 25, 2027 "
+          "hint": "13 Final Application Deadline: submit final versions of the application form, résumé/CV, and personal statement to the NS&FP Office (ec.nationalawards@emory.edu) 4:00 pm ET on March 25, 2027 ",
+          "consensusCount": 2
         },
         {
           "raw": "March 26, 2027",
@@ -179,7 +172,7 @@
           "type": "date",
           "context": "deadline",
           "isTentative": false,
-          "hint": "15 External Due Date: Application submitted by NS&FP March 26, 2027 "
+          "hint": "14 External Due Date: Application nominated by NS&FP March 26, 2027 "
         },
         {
           "raw": "March 31, 2027",
@@ -188,16 +181,27 @@
           "type": "date",
           "context": "other",
           "isTentative": false,
-          "hint": "16 Meet with Financial Aid advisor to complete Financial Aid Data Sheet and submit to the Beinecke Program Director (beineckescholarship@sperryfund.org) Before 4:00 pm ET on March 31, 2027  Next Steps: The NS&FP office will complete the Certification of Eligibility Form and include it with the application of the nominee. Nominees’ applications from participating universities are reviewed by a national foundation selection committee, who select approximately 20 award recipients. Recipients are notified no later than May 31 (and often much earlier). -- 1 of 4 -- Application Procedures: Beine"
+          "hint": "15 Submit Financial Aid Information by Invitation from the Beinecke program. Before 4:00 pm ET on March 31, 2027  Next Steps: Nominees’ applications from participating universities are reviewed by a national foundation selection committee, who select approximately 20 award recipients. Recipients are notified no later than June 1 (and often earlier). -- 1 of 4 -- Application Procedures: Beinecke Scholarship (2026-27) 2 IMPORTANT NOTES Consultation (Step 1) Make an appointment with an NS&FP advisor to discuss your eligibility and application competitiveness. Create Emory Internal Application"
         },
         {
-          "raw": "May 31",
-          "date": "2027-05-31",
+          "raw": "June 1",
+          "date": "2027-06-01",
           "dateEnd": null,
           "type": "date",
           "context": "other",
           "isTentative": false,
-          "hint": "16 Meet with Financial Aid advisor to complete Financial Aid Data Sheet and submit to the Beinecke Program Director (beineckescholarship@sperryfund.org) Before 4:00 pm ET on March 31, 2027  Next Steps: The NS&FP office will complete the Certification of Eligibility Form and include it with the application of the nominee. Nominees’ applications from participating universities are reviewed by a national foundation selection committee, who select approximately 20 award recipients. Recipients are notified no later than May 31 (and often much earlier). -- 1 of 4 -- Application Procedures: Beine"
+          "hint": "15 Submit Financial Aid Information by Invitation from the Beinecke program. Before 4:00 pm ET on March 31, 2027  Next Steps: Nominees’ applications from participating universities are reviewed by a national foundation selection committee, who select approximately 20 award recipients. Recipients are notified no later than June 1 (and often earlier). -- 1 of 4 -- Application Procedures: Beinecke Scholarship (2026-27) 2 IMPORTANT NOTES Consultation (Step 1) Make an appointment with an NS&FP advisor to discuss your eligibility and application competitiveness. Create Emory Internal Application"
+        },
+        {
+          "raw": "December 14, 2026",
+          "date": "2026-12-14",
+          "dateEnd": null,
+          "type": "date",
+          "context": "internal_deadline",
+          "isTentative": false,
+          "hint": "available by December 14, 2026",
+          "individualContext": "other",
+          "consensusCount": 2
         },
         {
           "raw": "February 25, 2027",
@@ -208,7 +212,7 @@
           "isTentative": false,
           "hint": "Recommendations should be submitted no later than 4:00 pm ET, February 25, 2027",
           "individualContext": "other",
-          "consensusCount": 5
+          "consensusCount": 4
         },
         {
           "raw": "February 25, 2027",
@@ -217,28 +221,8 @@
           "type": "date",
           "context": "deadline",
           "isTentative": false,
-          "hint": "edu, delivered by February 25, 2027",
-          "individualContext": "other",
-          "consensusCount": 5
-        },
-        {
-          "raw": "December 14, 2026",
-          "date": "2026-12-14",
-          "dateEnd": null,
-          "type": "date",
-          "context": "other",
-          "isTentative": false,
-          "hint": "available by December 14, 2026"
-        },
-        {
-          "raw": "February 25, 2027",
-          "date": "2027-02-25",
-          "dateEnd": null,
-          "type": "date",
-          "context": "deadline",
-          "isTentative": false,
-          "hint": "By 4:00 pm ET on February 25, 2027, submit your application, including the Beinecke",
-          "consensusCount": 5
+          "hint": "By 4:00 pm ET on February 25, 2027, submit your application, including the Statement of",
+          "consensusCount": 4
         },
         {
           "raw": "February 25, 2027",
@@ -249,7 +233,7 @@
           "isTentative": false,
           "hint": "Ensure that your recommenders submit their letters by February 25, 2027, as well",
           "individualContext": "recommenders",
-          "consensusCount": 5
+          "consensusCount": 4
         },
         {
           "raw": "March 18, 2027",
@@ -261,13 +245,15 @@
           "hint": "Nomination Decision Letters will be distributed via email by March 18, 2027"
         },
         {
-          "raw": "March 25, 2026",
-          "date": "2026-03-25",
+          "raw": "March 25, 2027",
+          "date": "2027-03-25",
           "dateEnd": null,
           "type": "date",
-          "context": "other",
+          "context": "deadline",
           "isTentative": false,
-          "hint": "By 4:00 pm ET on March 25, 2026, make all revisions to your personal statement, requesting"
+          "hint": "By 4:00 pm ET on March 25, 2027, make all revisions to your personal statement, requesting",
+          "individualContext": "other",
+          "consensusCount": 2
         },
         {
           "raw": "March 31, 2027",
@@ -276,7 +262,7 @@
           "type": "date",
           "context": "other",
           "isTentative": false,
-          "hint": "no later than 4:00 pm ET on Wednesday, March 31, 2027, unless instructed otherwise, to Dr"
+          "hint": "and then submit your information no later than 4:00 pm ET on Wednesday, March 31, 2027"
         }
       ],
       "awardFinder": [
@@ -581,7 +567,7 @@
     "discrepancies": [],
     "overallStatus": "Application Open",
     "overallMin": "2026-02-01",
-    "overallMax": "2027-03-26",
+    "overallMax": "2027-03-24",
     "actionItems": [],
     "recipientCheck": {
       "stale": null,
@@ -590,15 +576,6 @@
     },
     "rawDates": {
       "procedures": [
-        {
-          "raw": "between April 15-\n19, 2027",
-          "date": "2027-04-15",
-          "dateEnd": "2027-04-19",
-          "type": "range",
-          "context": "other",
-          "isTentative": false,
-          "hint": "Next steps: Applicants will be notified whether they have been selected as recipients between April 15- 19, 2027"
-        },
         {
           "raw": "February - March\n2026",
           "date": "2026-02-01",
@@ -617,7 +594,7 @@
           "type": "period",
           "context": "open",
           "isTentative": false,
-          "hint": "7 Begin online application (available Feb 12, 2027, in College Connect) February - March 2026 ",
+          "hint": "7 Begin online application (available Feb 11, 2027, in College Connect) February - March 2026 ",
           "consensusCount": 2
         },
         {
@@ -634,44 +611,36 @@
           "date": "2027-02-15",
           "dateEnd": null,
           "type": "period",
-          "context": "open",
+          "context": "other",
           "isTentative": true,
-          "hint": "2 Select and Confirm Recommender February 2027 ",
-          "individualContext": "other",
-          "consensusCount": 5
+          "hint": "2 Select and Confirm Recommenders February 2027 "
         },
         {
           "raw": "February 2027",
           "date": "2027-02-15",
           "dateEnd": null,
           "type": "period",
-          "context": "open",
+          "context": "other",
           "isTentative": true,
-          "hint": "3 Create/ Update Résumé February 2027 ",
-          "individualContext": "other",
-          "consensusCount": 5
+          "hint": "3 Create/ Update Résumé February 2027 "
         },
         {
           "raw": "February 2027",
           "date": "2027-02-15",
           "dateEnd": null,
           "type": "period",
-          "context": "open",
+          "context": "other",
           "isTentative": true,
-          "hint": "4 Request and Submit Outside Transcript(s): if applicable February 2027 ",
-          "individualContext": "other",
-          "consensusCount": 5
+          "hint": "4 Request and Upload Outside Transcript(s): if applicable February 2027 "
         },
         {
           "raw": "February 2027",
           "date": "2027-02-15",
           "dateEnd": null,
           "type": "period",
-          "context": "open",
+          "context": "other",
           "isTentative": true,
-          "hint": "5 Begin Drafting Personal Statement Essay February 2027 ",
-          "individualContext": "other",
-          "consensusCount": 5
+          "hint": "5 Begin Drafting Personal Statement Essay February 2027 "
         },
         {
           "raw": "March 2027",
@@ -680,7 +649,7 @@
           "type": "period",
           "context": "other",
           "isTentative": true,
-          "hint": "8 Follow Up with Recommender(s) March 2027 "
+          "hint": "8 Follow Up with Recommenders March 2027 "
         },
         {
           "raw": "March 2027",
@@ -692,66 +661,63 @@
           "hint": "9 Complete Financial Need Statement: if applicable March 2027 "
         },
         {
-          "raw": "Feb 12, 2027",
-          "date": "2027-02-12",
+          "raw": "April 16,\n2027",
+          "date": "2027-04-16",
+          "dateEnd": null,
+          "type": "date",
+          "context": "other",
+          "isTentative": false,
+          "hint": "Next steps: Applicants will be notified whether they have been selected as recipients around April 16, 2027"
+        },
+        {
+          "raw": "Feb 11, 2027",
+          "date": "2027-02-11",
           "dateEnd": null,
           "type": "date",
           "context": "open",
           "isTentative": false,
-          "hint": "7 Begin online application (available Feb 12, 2027, in College Connect) February - March 2026 "
+          "hint": "7 Begin online application (available Feb 11, 2027, in College Connect) February - March 2026 ",
+          "consensusCount": 2
         },
         {
-          "raw": "Mar 26, 2027",
-          "date": "2027-03-26",
-          "dateEnd": null,
-          "type": "date",
-          "context": "deadline",
-          "isTentative": true,
-          "hint": "10 Internal Application Submission: Submit Application Form, Résumé, Personal Statement, Financial Need Statement (if applicable), and Consent Form at https://collegeconnect.emory.edu/manage/login?realm= &r=/apply 11:59 PM ET Mar 26, 2027 (tentative)  -- 1 of 3 -- Application Procedures: Bredow Fund Award (2025-24) 2 Info Session/Consultation (Step 1) Attend an Internal Award Info Session for an overview of the award and application process and review the materials available on Canvas. If you still have questions, you can make an appointment with an NS&FP advisor to discuss your eligibility",
-          "consensusCount": 4
-        },
-        {
-          "raw": "Mar 26, 2027",
-          "date": "2027-03-26",
+          "raw": "Mar 24, 2027",
+          "date": "2027-03-24",
           "dateEnd": null,
           "type": "date",
           "context": "deadline",
           "isTentative": false,
-          "hint": "• Recommendation should be submitted no later than 11:59 PM ET on Mar 26, 2027",
-          "individualContext": "other",
-          "consensusCount": 4
+          "hint": "10 Internal Application Submission: Submit Application Form, Résumé, Personal Statement, Financial Need Statement (if applicable), and Consent Form at https://collegeconnect.emory.edu/manage/login?realm= &r=/apply 12pm (noon) ET Mar 24, 2027  -- 1 of 3 -- Application Procedures: Bredow Fund Award (2025-24) 2 Info Session/Consultation (Step 1) Attend an Internal Award Info Session for an overview of the award and application process and review the materials available on Canvas. If you still have questions, you can make an appointment with an NS&FP advisor to discuss your eligibility and app",
+          "consensusCount": 2
         },
         {
-          "raw": "Mar 26, 2027",
-          "date": "2027-03-26",
+          "raw": "Mar 25, 2027",
+          "date": "2027-03-25",
           "dateEnd": null,
           "type": "date",
-          "context": "deadline",
+          "context": "other",
           "isTentative": false,
-          "hint": "edu, by 11:59 pm ET on Mar 26, 2027",
-          "individualContext": "other",
-          "consensusCount": 4
+          "hint": "Recommendation should be submitted no later than 12 PM (noon) ET on Mar 25, 2027"
         },
         {
-          "raw": "Feb 15, 2027",
-          "date": "2027-02-15",
+          "raw": "Feb 11, 2027",
+          "date": "2027-02-11",
           "dateEnd": null,
           "type": "date",
           "context": "open",
           "isTentative": false,
-          "hint": "available beginning Feb 15, 2027",
-          "consensusCount": 5
+          "hint": "available beginning Feb 11, 2027",
+          "consensusCount": 2
         },
         {
-          "raw": "Mar 26, 2027",
-          "date": "2027-03-26",
+          "raw": "Mar 24, 2027",
+          "date": "2027-03-24",
           "dateEnd": null,
           "type": "date",
           "context": "deadline",
           "isTentative": false,
-          "hint": "by 11:59 PM ET on Mar 26, 2027",
+          "hint": "by 12:00pm (noon) ET on Mar 24, 2027",
           "individualContext": "other",
-          "consensusCount": 4
+          "consensusCount": 2
         }
       ],
       "awardFinder": [
@@ -1520,8 +1486,19 @@
       "cascadeEdit": "https://cascade.emory.edu/entity/open.act?id=9b362ad80ae720870ea40fa3a204e66e&type=page",
       "annualDeadlines": "https://college.emory.edu/national-awards/student-resources/annual-deadlines.html"
     },
-    "discrepancies": [],
-    "overallStatus": "Application Open",
+    "discrepancies": [
+      {
+        "type": "stale",
+        "status": "Urgent: Update Needed Now",
+        "min": "2025-05-15",
+        "max": "2026-11-17",
+        "minSource": "awardFinder",
+        "minRaw": "May 15, 2025",
+        "maxSource": "awardFinder",
+        "maxRaw": "November 17, 2026"
+      }
+    ],
+    "overallStatus": "Urgent: Update Needed Now",
     "overallMin": "2025-05-15",
     "overallMax": "2026-11-17",
     "actionItems": [
@@ -3268,7 +3245,7 @@
           "type": "date",
           "context": "other",
           "isTentative": false,
-          "hint": "Dependent on your course – either Tuesday 8th December 2026 or Wednesday 6th January 2027 (see Course Directory)"
+          "hint": "Dependent on your course – usually either Tuesday 8th December 2026 or Wednesday 6th January 2027 (see Course Directory)"
         },
         {
           "raw": "6th January 2027",
@@ -3277,7 +3254,7 @@
           "type": "date",
           "context": "other",
           "isTentative": false,
-          "hint": "Dependent on your course – either Tuesday 8th December 2026 or Wednesday 6th January 2027 (see Course Directory)"
+          "hint": "Dependent on your course – usually either Tuesday 8th December 2026 or Wednesday 6th January 2027 (see Course Directory)"
         },
         {
           "raw": "8th March 2027",
@@ -3401,13 +3378,13 @@
           "hint": "During the week of January 25-29, be sure to reserve time for final edits and stay in touch with your advisor"
         },
         {
-          "raw": "November-\nDecember 2026",
+          "raw": "November-December\n2026",
           "date": "2026-11-01",
           "dateEnd": null,
           "type": "period",
           "context": "other",
           "isTentative": false,
-          "hint": "8 Revise Short Essay Questions and Research Essay Be prepared to allow time to write and receive feedback on multiple drafts from an NS&FP advisor. November- December 2026 "
+          "hint": "8 Revise Written Statements, Research Activities, and Research Essay Be prepared to allow time to write and receive feedback on multiple drafts from an NS&FP advisor. November-December 2026 "
         },
         {
           "raw": "Fall 2026",
@@ -3448,7 +3425,7 @@
           "type": "period",
           "context": "open",
           "isTentative": true,
-          "hint": "5 Begin Drafting Short Essay Questions Fall 2026 ",
+          "hint": "5 Begin Drafting Written Statements and Research Activities Fall 2026 ",
           "individualContext": "other",
           "consensusCount": 5
         },
@@ -3479,7 +3456,7 @@
           "type": "period",
           "context": "other",
           "isTentative": true,
-          "hint": "9 Follow Up with Recommenders Early December 2026 "
+          "hint": "9 Follow Up with Recommenders and Request Letters in College Connect Early December 2026 "
         },
         {
           "raw": "September 2026",
@@ -3520,13 +3497,23 @@
           "hint": "11 Nomination Decision Letters Distributed (via email) January 12, 2027  IF NOMINATED"
         },
         {
+          "raw": "January 15, 2027",
+          "date": "2027-01-15",
+          "dateEnd": null,
+          "type": "date",
+          "context": "recommenders",
+          "isTentative": false,
+          "hint": "13 Request Letters of Recommendation in Goldwater Portal January 15, 2027 ",
+          "consensusCount": 2
+        },
+        {
           "raw": "January 28, 2027",
           "date": "2027-01-28",
           "dateEnd": null,
           "type": "date",
           "context": "deadline",
           "isTentative": false,
-          "hint": "13 Submit Online Application, including Final Version of Research Essay Send a copy of your essay to ec.nationalawards@emory.edu 4:00 PM ET January 28, 2027  Next Steps: The Goldwater Foundation will notify award recipients and honorable mentions by email in late March or early April. -- 1 of 6 -- Application Procedures: Goldwater Scholarship (2026-27) 2 IMPORTANT NOTES Attend Workshop/Event and/or Schedule Consultation (Step 1) Indicate your interest in the NS&FP Communications form in College Connect, then attend a summer workshop and/or STEM Awards event, review materials on Canvas, and",
+          "hint": "14 Submit Online Application, including Final Version of Research Essay Send a copy of your essay to ec.nationalawards@emory.edu 4:00 PM ET January 28, 2027  Next Steps: The Goldwater Foundation will notify award recipients by email in late March or early April. -- 1 of 6 -- Application Procedures: Goldwater Scholarship (2026-27) 2 IMPORTANT NOTES Attend Workshop/Event and/or Schedule Consultation (Step 1) Indicate your interest in the NS&FP Communications form in College Connect, then attend a summer workshop and/or STEM Awards event, review materials on Canvas, and then make an appointme",
           "consensusCount": 2
         },
         {
@@ -3567,18 +3554,7 @@
           "type": "date",
           "context": "deadline",
           "isTentative": false,
-          "hint": "Letters must be submitted to us electronically by 4 pm ET on December 17, 2026 via College Connect",
-          "consensusCount": 5
-        },
-        {
-          "raw": "December 17, 2026",
-          "date": "2026-12-17",
-          "dateEnd": null,
-          "type": "date",
-          "context": "deadline",
-          "isTentative": false,
-          "hint": "Recommendations should be submitted no later than 4:00pm ET on December 17, 2026",
-          "individualContext": "other",
+          "hint": "Letters must be submitted to us electronically by 4:00 PM ET on December 17, 2026 via College Connect",
           "consensusCount": 5
         },
         {
@@ -3598,7 +3574,29 @@
           "type": "date",
           "context": "deadline",
           "isTentative": false,
-          "hint": "By 4:00 PM on December 17, 2026, complete all parts of the online application and save a PDF copy",
+          "hint": "Recommendations should be submitted no later than 4:00 PM ET on December 17, 2026",
+          "individualContext": "other",
+          "consensusCount": 5
+        },
+        {
+          "raw": "January 15, 2027",
+          "date": "2027-01-15",
+          "dateEnd": null,
+          "type": "date",
+          "context": "recommenders",
+          "isTentative": false,
+          "hint": "in the official Goldwater Portal on or around January 15, 2027",
+          "individualContext": "other",
+          "consensusCount": 2
+        },
+        {
+          "raw": "December 17, 2026",
+          "date": "2026-12-17",
+          "dateEnd": null,
+          "type": "date",
+          "context": "deadline",
+          "isTentative": false,
+          "hint": "By 4:00 PM ET on December 17, 2026, complete all parts of the online application in the Goldwater Portal and",
           "individualContext": "other",
           "consensusCount": 5
         },
@@ -3612,13 +3610,22 @@
           "hint": "Nomination decision letters will be distributed via email by Tuesday, January 12, 2027"
         },
         {
+          "raw": "January 27, 2027",
+          "date": "2027-01-27",
+          "dateEnd": null,
+          "type": "date",
+          "context": "other",
+          "isTentative": false,
+          "hint": "their letters in the official Goldwater portal by January 27, 2027"
+        },
+        {
           "raw": "January 28, 2027",
           "date": "2027-01-28",
           "dateEnd": null,
           "type": "date",
           "context": "deadline",
           "isTentative": false,
-          "hint": "4:00 PM on January 28, 2027, you must make and upload revisions to your online application (including the",
+          "hint": "4:00 PM ET on January 28, 2027, you must make and upload revisions to your online application (including the",
           "individualContext": "other",
           "consensusCount": 2
         },
@@ -3629,7 +3636,7 @@
           "type": "date",
           "context": "deadline",
           "isTentative": false,
-          "hint": "deadline (January 29, 2027)"
+          "hint": "deadline (5:00 PM Central Time on Friday, January 29, 2027)"
         }
       ],
       "awardFinder": [
@@ -4671,7 +4678,7 @@
       "annualDeadlines": "https://college.emory.edu/national-awards/student-resources/annual-deadlines.html"
     },
     "discrepancies": [],
-    "overallStatus": "Application Open",
+    "overallStatus": "Application Closed",
     "overallMin": "2026-08-01",
     "overallMax": "2026-11-16",
     "actionItems": [
@@ -5353,8 +5360,19 @@
       "cascadeEdit": "https://cascade.emory.edu/entity/open.act?type=page&id=86c1b47c0ae72098246a8eca835b6c3e&confId=c59e92ea0ae7209872515ec0d0a9edd0",
       "annualDeadlines": "https://college.emory.edu/national-awards/student-resources/annual-deadlines.html"
     },
-    "discrepancies": [],
-    "overallStatus": "Application Open",
+    "discrepancies": [
+      {
+        "type": "stale",
+        "status": "Urgent: Update Needed Now",
+        "min": "2025-03-20",
+        "max": "2026-11-16",
+        "minSource": "procedures",
+        "minRaw": "spring 2025",
+        "maxSource": "awardFinder",
+        "maxRaw": "November 16, 2026"
+      }
+    ],
+    "overallStatus": "Urgent: Update Needed Now",
     "overallMin": "2025-03-20",
     "overallMax": "2026-11-16",
     "actionItems": [],
@@ -7228,14 +7246,12 @@
   {
     "awardName": "Shepard",
     "sourceStatus": {
-      "procedures": "no_dates_found",
+      "procedures": "ok",
       "awardFinder": "ok",
       "external": "not_tracked",
       "annualDeadlines": "ok"
     },
-    "sourceDetail": {
-      "procedures": "sample: \"\u0000\u0002\u0002\u0003 \u0004 \u0005 \u0006 \u0007 \u0004 \b \b\u0005\u000e\u000f \u0010 \u0011 \u0012 \u0013 \u0002\u0006\u000e\u0012 \u0005 \u0013\b\u0003 \u0006\u0010 \u0013\u0004 \u0002\u0014 \u0015 \u0016\u0017\u0018 \u0000\u0019\u0018\u001a\u0000\u0018 \u001b \u0012\u0000\u0019\u001a\u001a\u001b \u0000\u001a\u001c \u0014 \u0019\u001b \u0012\u001d\u001e\u001f\u001f! \" #$ ! %&'( #)*+*,- *. /0123 451678946 1:;93 <;=>?6 6 4@;93 <;A:4B:1CD07=>AEFGC4:HI53 J?:;3 2H922<KLL846 6 ?B?M …\""
-    },
+    "sourceDetail": {},
     "sourceUrls": {
       "procedures": "http://college.emory.edu/national-awards/documents/secure-documents/shepard-procedures.pdf",
       "awardFinder": "https://college.emory.edu/national-awards/awards/award-shepard.html",
@@ -7245,22 +7261,180 @@
       "annualDeadlines": "https://college.emory.edu/national-awards/student-resources/annual-deadlines.html"
     },
     "discrepancies": [],
-    "overallStatus": "New Cycle Dates Pending",
-    "overallMin": "2026-04-02",
-    "overallMax": "2026-04-02",
-    "actionItems": [
-      {
-        "type": "no_dates_found",
-        "source": "procedures",
-        "detail": "sample: \"\u0000\u0002\u0002\u0003 \u0004 \u0005 \u0006 \u0007 \u0004 \b \b\u0005\u000e\u000f \u0010 \u0011 \u0012 \u0013 \u0002\u0006\u000e\u0012 \u0005 \u0013\b\u0003 \u0006\u0010 \u0013\u0004 \u0002\u0014 \u0015 \u0016\u0017\u0018 \u0000\u0019\u0018\u001a\u0000\u0018 \u001b \u0012\u0000\u0019\u001a\u001a\u001b \u0000\u001a\u001c \u0014 \u0019\u001b \u0012\u001d\u001e\u001f\u001f! \" #$ ! %&'( #)*+*,- *. /0123 451678946 1:;93 <;=>?6 6 4@;93 <;A:4B:1CD07=>AEFGC4:HI53 J?:;3 2H922<KLL846 6 ?B?M …\""
-      }
-    ],
+    "overallStatus": "Dormant (Waiting for App to Open)",
+    "overallMin": "2027-02-15",
+    "overallMax": "2027-04-15",
+    "actionItems": [],
     "recipientCheck": {
       "stale": null,
       "mostRecentYear": null,
       "reason": "no_recipient_years_found"
     },
     "rawDates": {
+      "procedures": [
+        {
+          "raw": "Feb-March 2027",
+          "date": "2027-02-01",
+          "dateEnd": null,
+          "type": "period",
+          "context": "other",
+          "isTentative": false,
+          "hint": "3 Select and Confirm Two Recommenders Feb-March 2027 o"
+        },
+        {
+          "raw": "Feb-March 2027",
+          "date": "2027-02-01",
+          "dateEnd": null,
+          "type": "period",
+          "context": "other",
+          "isTentative": false,
+          "hint": "4 Request and Submit Outside Transcript(s): if applicable Feb-March 2027 o"
+        },
+        {
+          "raw": "Feb-March 2027",
+          "date": "2027-02-01",
+          "dateEnd": null,
+          "type": "period",
+          "context": "other",
+          "isTentative": false,
+          "hint": "5 Begin Drafting Statement of Purpose Feb-March 2027 o"
+        },
+        {
+          "raw": "Feb-March 2027",
+          "date": "2027-02-01",
+          "dateEnd": null,
+          "type": "period",
+          "context": "other",
+          "isTentative": false,
+          "hint": "6 Create/update CV/Résumé Feb-March 2027 o"
+        },
+        {
+          "raw": "Feb-March 2027",
+          "date": "2027-02-01",
+          "dateEnd": null,
+          "type": "period",
+          "context": "other",
+          "isTentative": false,
+          "hint": "7 Complete Financial Award Declaration and Cost of Education for each program Feb-March 2027 o"
+        },
+        {
+          "raw": "Spring 2027",
+          "date": "2027-03-20",
+          "dateEnd": null,
+          "type": "period",
+          "context": "other",
+          "isTentative": true,
+          "hint": "1 Attend Info Session or Schedule Consultation Spring 2027 o"
+        },
+        {
+          "raw": "first week of June (= 2027-06-01 to 2027-06-07)",
+          "date": "2027-06-01",
+          "dateEnd": "2027-06-07",
+          "type": "range",
+          "context": "other",
+          "isTentative": true,
+          "hint": "10 Application Submission: Submit Application, Letter(s) of Acceptance, Financial Award Declaration (s), Cost of Education Form (s), CV/ Resume, Statement of Purpose, Unofficial Emory Transcript, and Consent Form 4:00 PM ET April 1, 2027 o -- 1 of 3 -- Application Procedures: Shepard Scholarship (2026-27) 2 Next steps: We will notify all applicants of their award status before the standard graduate school acceptance deadline of April 15. Each recipient will receive a formal official decision letter with a confirmed award amount in the first week of June. IMPORTANT NOTES Info Session/Consulta"
+        },
+        {
+          "raw": "February 2027",
+          "date": "2027-02-15",
+          "dateEnd": null,
+          "type": "period",
+          "context": "open",
+          "isTentative": true,
+          "hint": "2 Begin Online Application (opens February 18, 2027) February 2027 o"
+        },
+        {
+          "raw": "March 2027",
+          "date": "2027-03-15",
+          "dateEnd": null,
+          "type": "period",
+          "context": "other",
+          "isTentative": true,
+          "hint": "8 Revise Statement of Purpose Be prepared to allow time to write and receive feedback from a NS&FP advisor. March 2027 o"
+        },
+        {
+          "raw": "March 2027",
+          "date": "2027-03-15",
+          "dateEnd": null,
+          "type": "period",
+          "context": "other",
+          "isTentative": true,
+          "hint": "9 Follow Up with Recommenders Mid- March 2027 o"
+        },
+        {
+          "raw": "February 18, 2027",
+          "date": "2027-02-18",
+          "dateEnd": null,
+          "type": "date",
+          "context": "open",
+          "isTentative": false,
+          "hint": "2 Begin Online Application (opens February 18, 2027) February 2027 o",
+          "consensusCount": 2
+        },
+        {
+          "raw": "April 1, 2027",
+          "date": "2027-04-01",
+          "dateEnd": null,
+          "type": "date",
+          "context": "deadline",
+          "isTentative": false,
+          "hint": "10 Application Submission: Submit Application, Letter(s) of Acceptance, Financial Award Declaration (s), Cost of Education Form (s), CV/ Resume, Statement of Purpose, Unofficial Emory Transcript, and Consent Form 4:00 PM ET April 1, 2027 o -- 1 of 3 -- Application Procedures: Shepard Scholarship (2026-27) 2 Next steps: We will notify all applicants of their award status before the standard graduate school acceptance deadline of April 15. Each recipient will receive a formal official decision letter with a confirmed award amount in the first week of June. IMPORTANT NOTES Info Session/Consulta",
+          "consensusCount": 4
+        },
+        {
+          "raw": "April 15",
+          "date": "2027-04-15",
+          "dateEnd": null,
+          "type": "date",
+          "context": "deadline",
+          "isTentative": false,
+          "hint": "10 Application Submission: Submit Application, Letter(s) of Acceptance, Financial Award Declaration (s), Cost of Education Form (s), CV/ Resume, Statement of Purpose, Unofficial Emory Transcript, and Consent Form 4:00 PM ET April 1, 2027 o -- 1 of 3 -- Application Procedures: Shepard Scholarship (2026-27) 2 Next steps: We will notify all applicants of their award status before the standard graduate school acceptance deadline of April 15. Each recipient will receive a formal official decision letter with a confirmed award amount in the first week of June. IMPORTANT NOTES Info Session/Consulta"
+        },
+        {
+          "raw": "February 18, 2027",
+          "date": "2027-02-18",
+          "dateEnd": null,
+          "type": "date",
+          "context": "open",
+          "isTentative": false,
+          "hint": "This application will be available beginning February 18, 2027",
+          "consensusCount": 2
+        },
+        {
+          "raw": "April 1, 2027",
+          "date": "2027-04-01",
+          "dateEnd": null,
+          "type": "date",
+          "context": "deadline",
+          "isTentative": false,
+          "hint": "• Recommendations should be submitted no later than 4:00 PM ET, April 1, 2027",
+          "individualContext": "other",
+          "consensusCount": 4
+        },
+        {
+          "raw": "April\n1, 2027",
+          "date": "2027-04-01",
+          "dateEnd": null,
+          "type": "date",
+          "context": "deadline",
+          "isTentative": false,
+          "hint": "Request that these transcripts be delivered by 4:00 PM ET on April 1, 2027, to ec",
+          "individualContext": "other",
+          "consensusCount": 4
+        },
+        {
+          "raw": "April 1, 2027",
+          "date": "2027-04-01",
+          "dateEnd": null,
+          "type": "date",
+          "context": "deadline",
+          "isTentative": false,
+          "hint": "4:00 PM ET on April 1, 2027",
+          "individualContext": "other",
+          "consensusCount": 4
+        }
+      ],
       "awardFinder": [
         {
           "raw": "April 2, 2026",
@@ -7303,9 +7477,9 @@
       "annualDeadlines": "https://college.emory.edu/national-awards/student-resources/annual-deadlines.html"
     },
     "discrepancies": [],
-    "overallStatus": "Application Open",
+    "overallStatus": "New Cycle Dates Pending",
     "overallMin": "2026-02-13",
-    "overallMax": "2027-03-26",
+    "overallMax": "2026-03-25",
     "actionItems": [],
     "recipientCheck": {
       "stale": null,
@@ -7348,8 +7522,8 @@
           "type": "period",
           "context": "open",
           "isTentative": true,
-          "hint": "2 Begin Online Application (available February 15, 2027 via College Connect) February 2027 o",
-          "consensusCount": 7
+          "hint": "2 Begin Online Application (available February 11, 2027 via College Connect) February 2027 o",
+          "consensusCount": 5
         },
         {
           "raw": "February 2027",
@@ -7360,7 +7534,7 @@
           "isTentative": true,
           "hint": "3 Select and Confirm Two Recommenders February 2027 o",
           "individualContext": "other",
-          "consensusCount": 7
+          "consensusCount": 5
         },
         {
           "raw": "February 2027",
@@ -7371,7 +7545,7 @@
           "isTentative": true,
           "hint": "4 Create/Update Résumé/CV February 2027 o",
           "individualContext": "other",
-          "consensusCount": 7
+          "consensusCount": 5
         },
         {
           "raw": "February 2027",
@@ -7382,7 +7556,7 @@
           "isTentative": true,
           "hint": "5 Request and Submit Outside Transcript(s): if applicable February 2027 o",
           "individualContext": "other",
-          "consensusCount": 7
+          "consensusCount": 5
         },
         {
           "raw": "February 2027",
@@ -7393,7 +7567,7 @@
           "isTentative": true,
           "hint": "6 Begin Drafting Personal Statement Essay February 2027 o",
           "individualContext": "other",
-          "consensusCount": 7
+          "consensusCount": 5
         },
         {
           "raw": "March 2027",
@@ -7405,67 +7579,60 @@
           "hint": "8 Follow Up with Recommenders March 2027 o"
         },
         {
-          "raw": "February 15, 2027",
-          "date": "2027-02-15",
+          "raw": "February 11, 2027",
+          "date": "2027-02-11",
           "dateEnd": null,
           "type": "date",
           "context": "open",
           "isTentative": false,
-          "hint": "2 Begin Online Application (available February 15, 2027 via College Connect) February 2027 o",
-          "consensusCount": 7
+          "hint": "2 Begin Online Application (available February 11, 2027 via College Connect) February 2027 o",
+          "consensusCount": 2
         },
         {
-          "raw": "March\n26, 2027",
-          "date": "2027-03-26",
+          "raw": "March 24, 2027",
+          "date": "2027-03-24",
           "dateEnd": null,
           "type": "date",
-          "context": "deadline",
+          "context": "other",
           "isTentative": false,
-          "hint": "9 Internal Application Submission: Submit Application Form, Résumé/CV, Personal Statement, NS&FP Consent Form to https://collegeconnect.emory.edu/manage/login?realm=& r=/apply 11:59 PM on March 26, 2027 o -- 1 of 3 -- Application Procedures: Sonny Carter Scholarship (2026-27) 2 IMPORTANT NOTES Info Session/Consultation (Step 1) Attend an Internal Awards Info Session for an overview of the award and application process. Then make an appointment with an NS&FP advisor when you are ready for an advisor to review a draft of your essay. Applicants are limited to one consultation appointment and on",
-          "consensusCount": 4
+          "hint": "12 PM (noon) on March 24, 2027 o -- 1 of 3 -- Application Procedures: Sonny Carter Scholarship (2026-27) 2 IMPORTANT NOTES Info Session/Consultation (Step 1) Attend an Internal Awards Info Session for an overview of the award and application process. Then make an appointment with an NS&FP advisor when you are ready for an advisor to review a draft of your essay. Applicants are limited to one consultation appointment and one feedback appointment. Online Application Form (Step 2) Log in and begin an application in College Connect (https://collegeconnect.emory.edu/manage/login?realm=&r=/apply)."
         },
         {
-          "raw": "February 15, 2027",
-          "date": "2027-02-15",
+          "raw": "February 11, 2027",
+          "date": "2027-02-11",
           "dateEnd": null,
           "type": "date",
           "context": "open",
           "isTentative": false,
-          "hint": "available beginning February 15, 2027",
-          "consensusCount": 7
+          "hint": "available beginning February 11, 2027",
+          "consensusCount": 2
         },
         {
-          "raw": "March 26, 2027",
-          "date": "2027-03-26",
+          "raw": "March 25, 2027",
+          "date": "2027-03-25",
           "dateEnd": null,
           "type": "date",
-          "context": "deadline",
+          "context": "other",
           "isTentative": false,
-          "hint": "o Recommendations should be submitted no later than 11:59 PM ET, March 26, 2027",
-          "individualContext": "other",
-          "consensusCount": 4
+          "hint": "o Recommendations should be submitted no later than 12 PM (noon) ET, March 25, 2027"
         },
         {
-          "raw": "March 26, 2027",
-          "date": "2027-03-26",
+          "raw": "March 24, 2027",
+          "date": "2027-03-24",
           "dateEnd": null,
           "type": "date",
-          "context": "deadline",
+          "context": "other",
           "isTentative": false,
-          "hint": "edu, by 11:59 PM ET on March 26, 2027",
-          "individualContext": "other",
-          "consensusCount": 4
+          "hint": "edu, by 11:59 PM ET on March 24, 2027"
         },
         {
-          "raw": "March 26, 2027",
-          "date": "2027-03-26",
+          "raw": "March 24,\n2027",
+          "date": "2027-03-24",
           "dateEnd": null,
           "type": "date",
-          "context": "deadline",
+          "context": "other",
           "isTentative": false,
-          "hint": "edu/manage/login?realm=&r=/apply/ by 11:59 PM, March 26, 2027",
-          "individualContext": "other",
-          "consensusCount": 4
+          "hint": "edu/manage/login?realm=&r=/apply/ by 12PM (noon), March 24, 2027"
         }
       ],
       "awardFinder": [
