@@ -1734,15 +1734,6 @@
           "hint": "The $1,500 grant can be used toward any CIEE summer or semester program through summer 2028"
         },
         {
-          "raw": "November 17",
-          "date": "2027-11-17",
-          "dateEnd": null,
-          "type": "date",
-          "context": "other",
-          "isTentative": false,
-          "hint": "Tuesday, November 17, 11:00 AM ET"
-        },
-        {
           "raw": "December 4",
           "date": "2027-12-04",
           "dateEnd": null,
@@ -4387,7 +4378,7 @@
       "annualDeadlines": "https://college.emory.edu/national-awards/student-resources/annual-deadlines.html"
     },
     "discrepancies": [],
-    "overallStatus": "Results Pending",
+    "overallStatus": "Dormant (Cycle Closed)",
     "overallMin": "2026-03-15",
     "overallMax": "2026-09-29",
     "actionItems": [
@@ -4678,7 +4669,7 @@
       "annualDeadlines": "https://college.emory.edu/national-awards/student-resources/annual-deadlines.html"
     },
     "discrepancies": [],
-    "overallStatus": "Application Closed",
+    "overallStatus": "Results Pending",
     "overallMin": "2026-08-01",
     "overallMax": "2026-11-16",
     "actionItems": [
