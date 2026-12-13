@@ -722,22 +722,22 @@
       ],
       "awardFinder": [
         {
-          "raw": "February 13, 2026",
-          "date": "2026-02-13",
+          "raw": "February 11, 2027",
+          "date": "2027-02-11",
           "dateEnd": null,
           "type": "date",
           "context": "open",
           "isTentative": false,
-          "hint": "Application Opens: 9:00 AM (ET), February 13, 2026"
+          "hint": "Application Opens: 9:00 AM (ET), February 11, 2027"
         },
         {
-          "raw": "March 25, 2026",
-          "date": "2026-03-25",
+          "raw": "March 24, 2027",
+          "date": "2027-03-24",
           "dateEnd": null,
           "type": "date",
           "context": "deadline",
           "isTentative": false,
-          "hint": "Application Deadline: 11:59 PM (ET), March 25, 2026"
+          "hint": "Application Deadline: 11:59 PM (ET), March 24, 2027"
         }
       ],
       "annualDeadlines": [
@@ -1732,15 +1732,6 @@
           "context": "other",
           "isTentative": true,
           "hint": "The $1,500 grant can be used toward any CIEE summer or semester program through summer 2028"
-        },
-        {
-          "raw": "December 4",
-          "date": "2027-12-04",
-          "dateEnd": null,
-          "type": "date",
-          "context": "other",
-          "isTentative": false,
-          "hint": "Friday, December 4, 3:00 PM ET"
         },
         {
           "raw": "December 16",
@@ -6850,9 +6841,19 @@
           ]
         },
         "daysApart": 1
+      },
+      {
+        "type": "stale",
+        "status": "Check for Deadline Immediately",
+        "min": "2026-01-15",
+        "max": "2026-09-10",
+        "minSource": "awardFinder",
+        "minRaw": "January 2026",
+        "maxSource": "awardFinder",
+        "maxRaw": "September 10, 2026"
       }
     ],
-    "overallStatus": "Dormant (Cycle Closed)",
+    "overallStatus": "Check for Deadline Immediately",
     "overallMin": "2026-01-15",
     "overallMax": "2026-09-10",
     "actionItems": [],
