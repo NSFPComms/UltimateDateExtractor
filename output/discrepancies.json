@@ -1137,21 +1137,7 @@
       "cascadeEdit": "https://cascade.emory.edu/entity/open.act?id=856920220ae72098246a8ecab7b686c0&type=page",
       "annualDeadlines": "https://college.emory.edu/national-awards/student-resources/annual-deadlines.html"
     },
-    "discrepancies": [
-      {
-        "type": "deadline_mismatch",
-        "category": "deadline",
-        "values": {
-          "procedures": [
-            "2026-10-10"
-          ],
-          "external": [
-            "2026-10-14"
-          ]
-        },
-        "daysApart": 4
-      }
-    ],
+    "discrepancies": [],
     "overallStatus": "Results Pending",
     "overallMin": "2026-03-20",
     "overallMax": "2026-11-02",
@@ -1416,6 +1402,26 @@
       ],
       "external": [
         {
+          "raw": "second Wednesday in October (= 2027-10-13)",
+          "date": "2027-10-13",
+          "dateEnd": null,
+          "type": "date",
+          "context": "deadline",
+          "isTentative": true,
+          "hint": "The next deadline coincides with the Gates Cambridge deadline, which has not been announced yet and is typically the second Wednesday in October (before midnight UK time)",
+          "consensusCount": 2
+        },
+        {
+          "raw": "second Wednesday in October (= 2027-10-13)",
+          "date": "2027-10-13",
+          "dateEnd": null,
+          "type": "date",
+          "context": "deadline",
+          "isTentative": true,
+          "hint": "ecause of Cambridge’s rolling admissions, we strongly suggest that you apply by the deadline for the Gates Cambridge Scholarship, which typically the second Wednesday in October",
+          "consensusCount": 2
+        },
+        {
           "raw": "September 6, 1943",
           "date": "1943-09-06",
           "dateEnd": null,
@@ -1425,33 +1431,13 @@
           "hint": "– Sir Winston Churchill speaking at Harvard University, September 6, 1943"
         },
         {
-          "raw": "November 2, 2026",
-          "date": "2026-11-02",
+          "raw": "November 1, 2027",
+          "date": "2027-11-01",
           "dateEnd": null,
           "type": "date",
           "context": "other",
           "isTentative": false,
-          "hint": "Monday, November 2, 2026, at 5pm Eastern Time"
-        },
-        {
-          "raw": "October 14, 2026",
-          "date": "2026-10-14",
-          "dateEnd": null,
-          "type": "date",
-          "context": "deadline",
-          "isTentative": false,
-          "hint": "The next deadline coincides with the Gates Cambridge deadline, Wednesday, October 14, 2026 (before midnight UK time)",
-          "consensusCount": 2
-        },
-        {
-          "raw": "October 14, 2026",
-          "date": "2026-10-14",
-          "dateEnd": null,
-          "type": "date",
-          "context": "deadline",
-          "isTentative": false,
-          "hint": "ecause of Cambridge’s rolling admissions, we strongly suggest that you apply by the deadline for the Gates Cambridge Scholarship, which is Wednesday, October 14, 2026",
-          "consensusCount": 2
+          "hint": "Monday, November 1, 2027, at 5pm Eastern Time"
         }
       ],
       "annualDeadlines": [
@@ -1563,7 +1549,7 @@
       "annualDeadlines": "not_tracked"
     },
     "sourceDetail": {
-      "external": "The user aborted a request."
+      "external": "HTTP 403"
     },
     "sourceUrls": {
       "procedures": null,
@@ -1581,7 +1567,7 @@
       {
         "type": "broken_link",
         "source": "external",
-        "detail": "The user aborted a request."
+        "detail": "HTTP 403"
       }
     ],
     "recipientCheck": {
@@ -4355,11 +4341,11 @@
     "sourceStatus": {
       "procedures": "ok",
       "awardFinder": "ok",
-      "external": "broken_link",
+      "external": "no_dates_found",
       "annualDeadlines": "ok"
     },
     "sourceDetail": {
-      "external": "The user aborted a request."
+      "external": "sample: \"How to Apply Applying for a Marshall Scholarship Please find more information below about the application process, the rules associated with applying for a Scholarship, what our selection committee lo…\""
     },
     "sourceUrls": {
       "procedures": "http://college.emory.edu/national-awards/documents/secure-documents/marshall-procedures.pdf",
@@ -4375,9 +4361,9 @@
     "overallMax": "2026-09-29",
     "actionItems": [
       {
-        "type": "broken_link",
+        "type": "no_dates_found",
         "source": "external",
-        "detail": "The user aborted a request."
+        "detail": "sample: \"How to Apply Applying for a Marshall Scholarship Please find more information below about the application process, the rules associated with applying for a Scholarship, what our selection committee lo…\""
       }
     ],
     "recipientCheck": {
@@ -6061,12 +6047,10 @@
     "sourceStatus": {
       "procedures": "not_tracked",
       "awardFinder": "ok",
-      "external": "no_dates_found",
+      "external": "ok",
       "annualDeadlines": "not_tracked"
     },
-    "sourceDetail": {
-      "external": "sample: \"Please wait while your request is being verified...\""
-    },
+    "sourceDetail": {},
     "sourceUrls": {
       "procedures": null,
       "awardFinder": "https://college.emory.edu/national-awards/awards/award-amgen-scholars.html",
@@ -6079,13 +6063,7 @@
     "overallStatus": "Application Likely Open",
     "overallMin": "2027-02-01",
     "overallMax": "2027-02-01",
-    "actionItems": [
-      {
-        "type": "no_dates_found",
-        "source": "external",
-        "detail": "sample: \"Please wait while your request is being verified...\""
-      }
-    ],
+    "actionItems": [],
     "recipientCheck": {
       "stale": null,
       "mostRecentYear": null,
@@ -6101,6 +6079,269 @@
           "context": "deadline",
           "isTentative": false,
           "hint": "Application deadline: 5:00 PM (ET), February 1, 2027"
+        }
+      ],
+      "external": [
+        {
+          "raw": "June 14 - August 20, 2027",
+          "date": "2027-06-14",
+          "dateEnd": "2027-08-20",
+          "type": "range",
+          "context": "other",
+          "isTentative": false,
+          "hint": "June 14 - August 20, 2027"
+        },
+        {
+          "raw": "June 1 - August 6, 2027",
+          "date": "2027-06-01",
+          "dateEnd": "2027-08-06",
+          "type": "range",
+          "context": "other",
+          "isTentative": false,
+          "hint": "June 1 - August 6, 2027"
+        },
+        {
+          "raw": "May 17 - July 25, 2027",
+          "date": "2027-05-17",
+          "dateEnd": "2027-07-25",
+          "type": "range",
+          "context": "other",
+          "isTentative": false,
+          "hint": "May 17 - July 25, 2027"
+        },
+        {
+          "raw": "June 2 - August 7, 2027",
+          "date": "2027-06-02",
+          "dateEnd": "2027-08-07",
+          "type": "range",
+          "context": "other",
+          "isTentative": true,
+          "hint": "June 2 - August 7, 2027 (tentative)"
+        },
+        {
+          "raw": "May 15 - July 18, 2026",
+          "date": "2026-05-15",
+          "dateEnd": "2026-07-18",
+          "type": "range",
+          "context": "other",
+          "isTentative": false,
+          "hint": "May 15 - July 18, 2026 (plus North America Symposium July 22-25)"
+        },
+        {
+          "raw": "July 22-25",
+          "date": "2026-07-22",
+          "dateEnd": "2026-07-25",
+          "type": "range",
+          "context": "other",
+          "isTentative": false,
+          "hint": "May 15 - July 18, 2026 (plus North America Symposium July 22-25)"
+        },
+        {
+          "raw": "June 1 - August 6, 2027",
+          "date": "2027-06-01",
+          "dateEnd": "2027-08-06",
+          "type": "range",
+          "context": "other",
+          "isTentative": false,
+          "hint": "June 1 - August 6, 2027"
+        },
+        {
+          "raw": "June 19 - August 14, 2027",
+          "date": "2027-06-19",
+          "dateEnd": "2027-08-14",
+          "type": "range",
+          "context": "other",
+          "isTentative": false,
+          "hint": "June 19 - August 14, 2027"
+        },
+        {
+          "raw": "June 7 - August 13, 2027",
+          "date": "2027-06-07",
+          "dateEnd": "2027-08-13",
+          "type": "range",
+          "context": "other",
+          "isTentative": false,
+          "hint": "June 7 - August 13, 2027"
+        },
+        {
+          "raw": "June 21 - August 27, 2027",
+          "date": "2027-06-21",
+          "dateEnd": "2027-08-27",
+          "type": "range",
+          "context": "other",
+          "isTentative": false,
+          "hint": "June 21 - August 27, 2027"
+        },
+        {
+          "raw": "May 30 - August 7, 2027",
+          "date": "2027-05-30",
+          "dateEnd": "2027-08-07",
+          "type": "range",
+          "context": "other",
+          "isTentative": false,
+          "hint": "May 30 - August 7, 2027"
+        },
+        {
+          "raw": "May 17 - July 25, 2027",
+          "date": "2027-05-17",
+          "dateEnd": "2027-07-25",
+          "type": "range",
+          "context": "other",
+          "isTentative": false,
+          "hint": "May 17 - July 25, 2027"
+        },
+        {
+          "raw": "June 1 - August 6, 2027",
+          "date": "2027-06-01",
+          "dateEnd": "2027-08-06",
+          "type": "range",
+          "context": "other",
+          "isTentative": false,
+          "hint": "June 1 - August 6, 2027"
+        },
+        {
+          "raw": "May 24 - July 30, 2027",
+          "date": "2027-05-24",
+          "dateEnd": "2027-07-30",
+          "type": "range",
+          "context": "other",
+          "isTentative": false,
+          "hint": "May 24 - July 30, 2027"
+        },
+        {
+          "raw": "June 1 - August 6, 2027",
+          "date": "2027-06-01",
+          "dateEnd": "2027-08-06",
+          "type": "range",
+          "context": "other",
+          "isTentative": false,
+          "hint": "June 1 - August 6, 2027"
+        },
+        {
+          "raw": "February 1, 2027",
+          "date": "2027-02-01",
+          "dateEnd": null,
+          "type": "date",
+          "context": "other",
+          "isTentative": false,
+          "hint": "February 1, 2027"
+        },
+        {
+          "raw": "February 1, 2027",
+          "date": "2027-02-01",
+          "dateEnd": null,
+          "type": "date",
+          "context": "other",
+          "isTentative": false,
+          "hint": "February 1, 2027"
+        },
+        {
+          "raw": "February 1, 2027",
+          "date": "2027-02-01",
+          "dateEnd": null,
+          "type": "date",
+          "context": "other",
+          "isTentative": false,
+          "hint": "February 1, 2027"
+        },
+        {
+          "raw": "February 1, 2027",
+          "date": "2027-02-01",
+          "dateEnd": null,
+          "type": "date",
+          "context": "other",
+          "isTentative": false,
+          "hint": "February 1, 2027"
+        },
+        {
+          "raw": "February 1, 2027",
+          "date": "2027-02-01",
+          "dateEnd": null,
+          "type": "date",
+          "context": "other",
+          "isTentative": false,
+          "hint": "February 1, 2027"
+        },
+        {
+          "raw": "February 1, 2027",
+          "date": "2027-02-01",
+          "dateEnd": null,
+          "type": "date",
+          "context": "other",
+          "isTentative": false,
+          "hint": "February 1, 2027"
+        },
+        {
+          "raw": "February 1, 2027",
+          "date": "2027-02-01",
+          "dateEnd": null,
+          "type": "date",
+          "context": "other",
+          "isTentative": false,
+          "hint": "February 1, 2027"
+        },
+        {
+          "raw": "February 1, 2027",
+          "date": "2027-02-01",
+          "dateEnd": null,
+          "type": "date",
+          "context": "other",
+          "isTentative": false,
+          "hint": "February 1, 2027"
+        },
+        {
+          "raw": "February 1, 2027",
+          "date": "2027-02-01",
+          "dateEnd": null,
+          "type": "date",
+          "context": "other",
+          "isTentative": false,
+          "hint": "February 1, 2027"
+        },
+        {
+          "raw": "February 1, 2027",
+          "date": "2027-02-01",
+          "dateEnd": null,
+          "type": "date",
+          "context": "other",
+          "isTentative": false,
+          "hint": "February 1, 2027"
+        },
+        {
+          "raw": "February 1, 2027",
+          "date": "2027-02-01",
+          "dateEnd": null,
+          "type": "date",
+          "context": "other",
+          "isTentative": false,
+          "hint": "February 1, 2027"
+        },
+        {
+          "raw": "February 1, 2027",
+          "date": "2027-02-01",
+          "dateEnd": null,
+          "type": "date",
+          "context": "other",
+          "isTentative": false,
+          "hint": "February 1, 2027"
+        },
+        {
+          "raw": "February 1, 2027",
+          "date": "2027-02-01",
+          "dateEnd": null,
+          "type": "date",
+          "context": "other",
+          "isTentative": false,
+          "hint": "February 1, 2027"
+        },
+        {
+          "raw": "February 1, 2027",
+          "date": "2027-02-01",
+          "dateEnd": null,
+          "type": "date",
+          "context": "other",
+          "isTentative": false,
+          "hint": "February 1, 2027"
         }
       ]
     }
@@ -6208,7 +6449,7 @@
       "annualDeadlines": "https://college.emory.edu/national-awards/student-resources/annual-deadlines.html"
     },
     "discrepancies": [],
-    "overallStatus": "Lookout for Open Date",
+    "overallStatus": "App Open Soon if Not Now",
     "overallMin": "2027-03-20",
     "overallMax": "2027-03-20",
     "actionItems": [
